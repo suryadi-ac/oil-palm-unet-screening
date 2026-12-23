@@ -1,0 +1,28 @@
+{
+  "title": "Oil Palm U-Net Screening from LiDAR-Derived Terrain: Research Software",
+  "creators": [
+    {
+      "name": "Liawatimena, Suryadiputra",
+      "affiliation": "Bina Nusantara University, Jakarta, Indonesia"
+    },
+    {
+      "name": "Anisi, Muhammad Reza Putra",
+      "affiliation": "Bina Nusantara University, Jakarta, Indonesia"
+    }
+  ],
+  "description": "Research software for U-Net semantic segmentation and candidate oil-palm planting-point screening from LiDAR-derived terrain, including spatial validation, contextual Random Forest comparison, paired model audit, deterministic geometry diagnostics and synthetic tests. Originally developed by Muhammad Reza Putra Anisi (R3tarb0y/LiDAR-Terrain-Imagery, commit 34a74467426d09e7026aad281e5413cc338ce241); distributed with permission under the MIT License and maintained by Suryadiputra Liawatimena. This code-only release excludes proprietary terrain data, land-use reference maps, model weights and experiment outputs. It does not independently verify reported experimental results.",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "upload_type": "software",
+  "keywords": [
+    "computer vision",
+    "U-Net",
+    "LiDAR",
+    "semantic segmentation",
+    "oil palm",
+    "spatial validation",
+    "Random Forest",
+    "geospatial analysis"
+  ]
+}
