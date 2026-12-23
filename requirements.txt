@@ -1,0 +1,18 @@
+# Python 3.12 is what the thesis runs were executed with.
+numpy>=2.0,<3
+scipy>=1.13,<2
+pandas>=2.2,<3
+scikit-learn>=1.5,<2
+matplotlib>=3.9,<4
+laspy[lazrs]>=2.6,<3
+rasterio>=1.4,<2
+psutil>=6,<8
+torch>=2.5,<3
+shapely>=2.0,<3
+pyshp>=2.3,<3
+openpyxl>=3.1,<4
+pyproj>=3.6,<4
+contourpy>=1.2,<2
+
+# Test-only (pytest is also used by the upstream environment).
+pytest>=8
